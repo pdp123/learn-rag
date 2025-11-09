@@ -1,0 +1,46 @@
+{
+  "company": "TechCorp",
+  "employees": [
+    {
+      "id": 1,
+      "name": "Alice Smith",
+      "position": "Software Engineer",
+      "skills": [
+        "Python",
+        "C++",
+        "Machine Learning"
+      ],
+      "projects": [
+        {
+          "name": "Project A",
+          "duration_months": 6
+        },
+        {
+          "name": "Project B",
+          "duration_months": 12
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Bob Johnson",
+      "position": "Data Scientist",
+      "skills": [
+        "R",
+        "Python",
+        "Statistics"
+      ],
+      "projects": [
+        {
+          "name": "Project X",
+          "duration_months": 9
+        },
+        {
+          "name": "Project Y",
+          "duration_months": 15
+        }
+      ]
+    }
+  ],
+  "main_office": "New Delhi"
+}
